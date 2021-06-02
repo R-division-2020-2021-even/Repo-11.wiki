@@ -5,18 +5,9 @@
 Welcome to Engineering Exploration!!!
 
 ![Petri Plate](https://800ezmicro.com/images/product_images/media_preparation/mediafill/plate-pourer-stacker-transfer.jpg)
-   * Student name: Mihir R. Kalakamb
-*    Roll no.: 1829
-*    USN No.: 01FE20BEC282
-
-*     Student name: Nitin J.K
-*     Roll no.: 1826
-*     USN No.: 01FE20BEE102
-
-*    Student name: Sneha Doddamani
-*    Roll no.: 1823
-*    USN No.:01FE20BEE092
-
-*    Student name: Nikhita H. M
-*    Roll no.:1822
-*    USN No.: 01FE20BEE091
+|Sl No.|STUDENT NAME | ROLL No. | USN No.|
+|------|-------------|----------|--------|
+|1.|Mihir R. Kalakamb| 1829|01FE20BEC282|
+|2.|Nitin J.K|1826|01FE20BEE102|
+|3.|Sneha Doddamani|1823|01FE20BEE092|
+|4.|Nikitha M|1822|01FE20BEE091|
