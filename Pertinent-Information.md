@@ -21,3 +21,9 @@ The Information Regarding The Source Is Collected By The Following Source:
 * Subject Experts
 * Journals
 
+
+![Automatic petri plate loading machine](https://800ezmicro.com/images/product_images/media_preparation/mediafill/plate-pourer-stacker-transfer.jpg)
+
+|Sl no.| Components Used | Mechanism or working principle| Link Address|
+|------|-----------------|-------------------------------|-------------|
+|1.|Robotic arm|A robot arm has a mechanical structure that alters its form using a group of electric motors that behave like servo motors, pneumatic, or hydraulic actuators.|
