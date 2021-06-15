@@ -26,4 +26,6 @@ The Information Regarding The Source Is Collected By The Following Source:
 
 |Sl no.| Components Used | Mechanism or working principle| Link Address|
 |------|-----------------|-------------------------------|-------------|
-|1.|Robotic arm|A robot arm has a mechanical structure that alters its form using a group of electric motors that behave like servo motors, pneumatic, or hydraulic actuators.|
+|1.|Robotic arm|A robot arm has a mechanical structure that alters its form using a group of electric motors that behave like servo motors, pneumatic, or hydraulic actuators.|https://www.youtube.com/watch?v=_B3gWd3A_SI|
+|2.|Conveyer belt | It moves the petri plates to and from the filling point.|https://www.youtube.com/watch?v=wNJRdmSLFE0|
+|3.|IR, Proximity sensors| They sense plates and filling of the media using IR radiations and sensing the distance/proximity.|www.youtube.com/watch?v=zq51oZMzyP0|
