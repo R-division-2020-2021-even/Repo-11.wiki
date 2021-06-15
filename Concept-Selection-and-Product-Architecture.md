@@ -49,3 +49,4 @@
 ||Portability|+|It is small in size|
 ||Use of standard parts|+|Standard parts are used.|
 
+## Function Tree
