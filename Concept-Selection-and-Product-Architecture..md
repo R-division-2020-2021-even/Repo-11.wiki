@@ -49,4 +49,7 @@
 ||Portability|+|It is small in size|
 ||Use of standard parts|+|Standard parts are used.|
 
-## Function Tree
+## Clustering Subsystems
+
+![Substems clustering](https://user-images.githubusercontent.com/83972135/122059963-c67ce200-ce0a-11eb-84a8-55e2b7c2f5ce.jpeg)
+
