@@ -53,3 +53,9 @@
 
 ![Substems clustering](https://user-images.githubusercontent.com/83972135/122059963-c67ce200-ce0a-11eb-84a8-55e2b7c2f5ce.jpeg)
 
+# Identified list of Sub-systems :
+1. User Input
+1. Controlling unit
+1. Sensing and user acknowledgement
+
+
