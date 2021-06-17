@@ -15,6 +15,7 @@ Design an automatic petri-plate loading machine, which is user-friendly, portabl
 ![Function tree block diagram](https://user-images.githubusercontent.com/83972135/122071685-92a6ba00-ce14-11eb-8e9f-b15103b8a1e0.jpeg)
 
 
+
 # Morphological Chart
 
 | **Sub functions** | **Means 1** | **Means 2** | **Means 3** | **Means 4** |
@@ -25,3 +26,13 @@ Design an automatic petri-plate loading machine, which is user-friendly, portabl
 |Clean the petri plate| Spraying| Antimicrobial solutions | Wiping | 
 |Filling of the media| Hydraulics | Piping|
 |Sensing amount of media filled| IR sensors | Proximity sensors | Ultrasonic Sensor | Photoelectric sensor |
+
+
+# Concept Design1:
+
+![Concept Design1](https://user-images.githubusercontent.com/83972135/122343568-76fdf980-cf63-11eb-8ece-ca73346d7f9b.jpeg)
+
+
+# Concept Design2:
+
+![Concept Design2](https://user-images.githubusercontent.com/83972135/122343868-ccd2a180-cf63-11eb-86f8-e8918d417949.jpeg)
